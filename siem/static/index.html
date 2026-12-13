@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini SIEM</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <h1>Mini SIEM</h1>
+      <p id="range" class="muted">No data loaded</p>
+    </div>
+    <div class="actions">
+      <button id="btn-sample" class="btn primary" type="button">Load sample data</button>
+      <label class="btn" for="file">Upload log file</label>
+      <input id="file" type="file" accept=".log,.txt,text/plain" hidden>
+      <button id="btn-reset" class="btn ghost" type="button">Clear data</button>
+    </div>
+  </header>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <main id="app"></main>
+  <aside id="drawer" aria-label="Alert details" hidden></aside>
+  <script src="/static/app.js"></script>
+</body>
+</html>
